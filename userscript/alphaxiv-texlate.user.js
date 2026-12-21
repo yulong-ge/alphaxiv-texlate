@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         alphaXiv × TeXlate 中文 PDF
 // @namespace    local.texlate.alphaxiv
-// @version      0.6.0
+// @version      0.6.1
 // @description  在 alphaXiv 阅读器内切换译文、全文重译、管理翻译任务和下载 PDF，划线翻译默认中文
 // @match        https://www.alphaxiv.org/*
 // @match        https://alphaxiv.org/*
@@ -15,6 +15,7 @@
 // @homepageURL  https://github.com/yulong-ge/alphaxiv-texlate
 // @updateURL    https://raw.githubusercontent.com/yulong-ge/alphaxiv-texlate/main/userscript/alphaxiv-texlate.user.js
 // @downloadURL  https://raw.githubusercontent.com/yulong-ge/alphaxiv-texlate/main/userscript/alphaxiv-texlate.user.js
+// @license      LicenseRef-MITNC-1.0
 // ==/UserScript==
 
 /*

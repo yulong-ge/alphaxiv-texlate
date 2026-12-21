@@ -1,5 +1,7 @@
 # alphaXiv × TeXlate
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 在 [alphaXiv](https://www.alphaxiv.org) 的论文阅读器里，一键把 PDF 换成本地 [TeXlate](https://github.com/WncFht/texlate) 翻译的中文版或中英对照版。切换在阅读器内原地完成，不刷新页面，alphaXiv 的 AI 侧边栏、引用弹窗和页内跳转照常可用。
 
 ## 组成
@@ -48,4 +50,4 @@
 
 ## 许可
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`，MIT + NO CLAUDE License）。
